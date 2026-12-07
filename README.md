@@ -1,4 +1,4 @@
-﻿# Quiz Mexicano - duelo de cultura en un solo teléfono
+﻿# Quiz Mexicano 
  
 ### Ciclo 1 - La pregunta
 
