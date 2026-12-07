@@ -88,10 +88,5 @@ flutter test
 flutter run
 ```
 
-Para jugar, escriban sus nombres, toquen **Jugar** y pongan el teléfono acostado entre los dos. Cuando alguien gane la pregunta, toquen **Siguiente**.
 
-## Aplicación terminada
 
-<p align="center">
-  <img src="docs/images/tdd/app-final.png" alt="Quiz Mexicano ejecutándose en Android" width="360">
-</p>
