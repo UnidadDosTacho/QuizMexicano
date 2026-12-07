@@ -1,13 +1,5 @@
 ﻿# Quiz Mexicano - duelo de cultura en un solo teléfono
-
-Juego de preguntas de cultura mexicana para dos jugadores en el mismo teléfono. La pantalla se divide en dos: el jugador 2 ve su mitad volteada desde el otro lado de la mesa. Los dos reciben la misma pregunta al mismo tiempo y gana el punto el primero que contesta bien. Quien se equivoca queda bloqueado en esa pregunta. Después de 10 preguntas se muestra el ganador. La app no usa internet ni APIs: las preguntas vienen dentro del código.
-
-**Autor:** Luis Fernando Campuzano H.
-
-## Desarrollo con TDD
-
-Cada ciclo empieza con una prueba que falla (fase roja) y termina con el código mínimo que la hace pasar (fase verde). El proyecto sigue una Arquitectura Limpia sencilla: `dominio/` tiene las reglas del juego en Dart puro y `presentacion/` tiene el ViewModel y las pantallas.
-
+ 
 ### Ciclo 1 - La pregunta
 
 Una pregunta tiene un texto, exactamente 4 opciones y el índice de la correcta. Las pruebas verifican que reconoce la respuesta correcta, que rechaza las incorrectas y que no permite crear preguntas mal formadas.
@@ -95,12 +87,3 @@ flutter analyze
 flutter test
 flutter run
 ```
-
-Para jugar, escriban sus nombres, toquen **Jugar** y pongan el teléfono acostado entre los dos. Cuando alguien gane la pregunta, toquen **Siguiente**.
-
-## Aplicación terminada
-
-<p align="center">
-  <img src="images/tdd/app-final.png" alt="Quiz Mexicano ejecutándose en Android" width="360">
-</p>
-
